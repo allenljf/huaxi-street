@@ -1,10 +1,10 @@
 {
   "version": 1,
   "rulesVersion": "research-v1",
-  "generatedAt": "2026-12-01T21:07:47.223212+08:00",
+  "generatedAt": "2026-12-02T13:11:46.914132+08:00",
   "expectedTaiwanSession": "2026-12-01",
   "scheduleText": "亞洲 週一至五 16:00 · 美國 週二至六 08:00（台北時間）",
-  "lastBatch": "us",
+  "lastBatch": "asia",
   "researchSources": true,
   "privateResearch": false,
   "markets": [
@@ -16,12 +16,10 @@
       "region": "tw",
       "kind": "index",
       "sourceUrl": "https://www.twse.com.tw/zh/indices/taiex/mi-5min-hist.html",
-      "sessionDate": "2026-11-27",
-      "close": 39308.078125,
-      "changePct": 0.4,
+      "sessionDate": "2026-12-01",
+      "close": 41540.0390625,
+      "changePct": 1.02,
       "sparkline": [
-        46128.46875,
-        46948.71875,
         46164.71875,
         45857.66015625,
         46551.12890625,
@@ -79,17 +77,11 @@
         40122.3515625,
         38195.4296875,
         39151.80859375,
-        39308.078125
+        39308.078125,
+        41119.55078125,
+        41540.0390625
       ],
       "history": [
-        {
-          "date": "2025-11-13",
-          "close": 27903.560546875
-        },
-        {
-          "date": "2025-11-14",
-          "close": 27397.5
-        },
         {
           "date": "2025-11-17",
           "close": 27447.310546875
@@ -1089,29 +1081,86 @@
         {
           "date": "2026-11-27",
           "close": 39308.078125
+        },
+        {
+          "date": "2026-11-30",
+          "close": 41119.55078125
+        },
+        {
+          "date": "2026-12-01",
+          "close": 41540.0390625
         }
       ],
-      "buyScore": null,
-      "sellScore": null,
+      "buyScore": 6.2,
+      "sellScore": 4.4,
       "confirmed": false,
       "leveraged": false,
-      "status": "stale",
+      "status": "fresh",
       "dataCount": 1211,
-      "scoreStatus": "warming",
+      "scoreStatus": "ready",
       "reasons": [
-        "行情尚未更新至最近完整交易日"
+        "長期趨勢與進場節奏綜合觀察"
       ],
-      "details": [],
+      "details": [
+        {
+          "name": "長期均線",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "SMA50 44661.36 · SMA200 41785.21"
+        },
+        {
+          "name": "高點回落",
+          "buyScore": 8,
+          "sellScore": null,
+          "value": "距252日高點 −16.62%"
+        },
+        {
+          "name": "RSI (14)",
+          "buyScore": 6,
+          "sellScore": 5,
+          "value": "RSI 49.61"
+        },
+        {
+          "name": "KD (9, 1/3)",
+          "buyScore": 6,
+          "sellScore": 5,
+          "value": "K 71.50 · D 53.98"
+        },
+        {
+          "name": "布林通道 (20, 2)",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "下軌 36261.64 · 上軌 44904.30"
+        },
+        {
+          "name": "MACD (12, 26, 9)",
+          "buyScore": 8,
+          "sellScore": 2,
+          "value": "Histogram 341.693"
+        },
+        {
+          "name": "ADX / DMI (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ADX 35.96 · +DI 27.32 · −DI 36.48"
+        },
+        {
+          "name": "ATR 波動率 (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ATR / 收盤 4.13%"
+        }
+      ],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-01",
-      "lastSuccessfulFetchAt": "2026-12-01T04:38:01.453214+08:00",
-      "lastAttemptedAt": "2026-12-01T04:38:01.453214+08:00",
+      "lastSuccessfulFetchAt": "2026-12-02T13:11:46.914132+08:00",
+      "lastAttemptedAt": "2026-12-02T13:11:46.914132+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-01T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-02T16:00:00+08:00"
     },
     {
       "id": "2330",
@@ -1121,12 +1170,10 @@
       "region": "tw",
       "kind": "stock",
       "sourceUrl": "https://www.twse.com.tw/zh/trading/historical/stock-day.html",
-      "sessionDate": "2026-11-27",
-      "close": 2180.0,
-      "changePct": 1.63,
+      "sessionDate": "2026-12-01",
+      "close": 2280.0,
+      "changePct": 0.0,
       "sparkline": [
-        2432.838623046875,
-        2378.0,
         2382.9853515625,
         2402.9267578125,
         2452.780029296875,
@@ -1184,17 +1231,11 @@
         2230.0,
         2150.0,
         2145.0,
-        2180.0
+        2180.0,
+        2280.0,
+        2280.0
       ],
       "history": [
-        {
-          "date": "2025-11-14",
-          "close": 1412.676025390625
-        },
-        {
-          "date": "2025-11-17",
-          "close": 1427.494140625
-        },
         {
           "date": "2025-11-18",
           "close": 1387.9788818359375
@@ -1205,7 +1246,7 @@
         },
         {
           "date": "2025-11-20",
-          "close": 1437.373046875
+          "close": 1437.3731689453125
         },
         {
           "date": "2025-11-21",
@@ -1213,11 +1254,11 @@
         },
         {
           "date": "2025-11-24",
-          "close": 1358.3421630859375
+          "close": 1358.34228515625
         },
         {
           "date": "2025-11-25",
-          "close": 1397.857666015625
+          "close": 1397.8577880859375
         },
         {
           "date": "2025-11-26",
@@ -1241,15 +1282,15 @@
         },
         {
           "date": "2025-12-03",
-          "close": 1432.43359375
+          "close": 1432.4337158203125
         },
         {
           "date": "2025-12-04",
-          "close": 1427.494140625
+          "close": 1427.4942626953125
         },
         {
           "date": "2025-12-05",
-          "close": 1442.3125
+          "close": 1442.3126220703125
         },
         {
           "date": "2025-12-08",
@@ -1277,7 +1318,7 @@
         },
         {
           "date": "2025-12-16",
-          "close": 1422.3408203125
+          "close": 1422.3406982421875
         },
         {
           "date": "2025-12-17",
@@ -1305,15 +1346,15 @@
         },
         {
           "date": "2025-12-26",
-          "close": 1496.6790771484375
+          "close": 1496.678955078125
         },
         {
           "date": "2025-12-29",
-          "close": 1516.502685546875
+          "close": 1516.5028076171875
         },
         {
           "date": "2025-12-30",
-          "close": 1506.5908203125
+          "close": 1506.5909423828125
         },
         {
           "date": "2025-12-31",
@@ -1333,15 +1374,15 @@
         },
         {
           "date": "2026-01-07",
-          "close": 1660.2235107421875
+          "close": 1660.223388671875
         },
         {
           "date": "2026-01-08",
-          "close": 1670.1353759765625
+          "close": 1670.13525390625
         },
         {
           "date": "2026-01-09",
-          "close": 1665.1793212890625
+          "close": 1665.179443359375
         },
         {
           "date": "2026-01-12",
@@ -1365,11 +1406,11 @@
         },
         {
           "date": "2026-01-19",
-          "close": 1744.4735107421875
+          "close": 1744.4737548828125
         },
         {
           "date": "2026-01-20",
-          "close": 1759.3414306640625
+          "close": 1759.34130859375
         },
         {
           "date": "2026-01-21",
@@ -1377,11 +1418,11 @@
         },
         {
           "date": "2026-01-22",
-          "close": 1744.4735107421875
+          "close": 1744.4737548828125
         },
         {
           "date": "2026-01-23",
-          "close": 1754.3853759765625
+          "close": 1754.385498046875
         },
         {
           "date": "2026-01-26",
@@ -1397,11 +1438,11 @@
         },
         {
           "date": "2026-01-29",
-          "close": 1789.0767822265625
+          "close": 1789.07666015625
         },
         {
           "date": "2026-01-30",
-          "close": 1759.3414306640625
+          "close": 1759.34130859375
         },
         {
           "date": "2026-02-02",
@@ -1429,23 +1470,23 @@
         },
         {
           "date": "2026-02-10",
-          "close": 1863.4150390625
+          "close": 1863.4149169921875
         },
         {
           "date": "2026-02-11",
-          "close": 1898.1063232421875
+          "close": 1898.106201171875
         },
         {
           "date": "2026-02-23",
-          "close": 1883.2386474609375
+          "close": 1883.238525390625
         },
         {
           "date": "2026-02-24",
-          "close": 1947.6651611328125
+          "close": 1947.665283203125
         },
         {
           "date": "2026-02-25",
-          "close": 1997.22412109375
+          "close": 1997.2239990234375
         },
         {
           "date": "2026-02-26",
@@ -1465,11 +1506,11 @@
         },
         {
           "date": "2026-03-05",
-          "close": 1883.2386474609375
+          "close": 1883.238525390625
         },
         {
           "date": "2026-03-06",
-          "close": 1873.3267822265625
+          "close": 1873.326904296875
         },
         {
           "date": "2026-03-09",
@@ -1481,7 +1522,7 @@
         },
         {
           "date": "2026-03-11",
-          "close": 1922.8856201171875
+          "close": 1922.8857421875
         },
         {
           "date": "2026-03-12",
@@ -1493,7 +1534,7 @@
         },
         {
           "date": "2026-03-16",
-          "close": 1828.7237548828125
+          "close": 1828.723876953125
         },
         {
           "date": "2026-03-17",
@@ -2194,29 +2235,86 @@
         {
           "date": "2026-11-27",
           "close": 2180.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 2280.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2280.0
         }
       ],
-      "buyScore": null,
-      "sellScore": null,
+      "buyScore": 7.3,
+      "sellScore": 2.9,
       "confirmed": false,
       "leveraged": false,
-      "status": "stale",
+      "status": "fresh",
       "dataCount": 1211,
-      "scoreStatus": "warming",
+      "scoreStatus": "ready",
       "reasons": [
-        "行情尚未更新至最近完整交易日"
+        "長期趨勢與進場節奏綜合觀察"
       ],
-      "details": [],
+      "details": [
+        {
+          "name": "長期均線",
+          "buyScore": 8,
+          "sellScore": 2,
+          "value": "SMA50 2357.70 · SMA200 2236.67"
+        },
+        {
+          "name": "高點回落",
+          "buyScore": 8,
+          "sellScore": null,
+          "value": "距252日高點 −11.80%"
+        },
+        {
+          "name": "RSI (14)",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "RSI 52.10"
+        },
+        {
+          "name": "KD (9, 1/3)",
+          "buyScore": 6,
+          "sellScore": 5,
+          "value": "K 71.92 · D 57.21"
+        },
+        {
+          "name": "布林通道 (20, 2)",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "下軌 2011.57 · 上軌 2407.93"
+        },
+        {
+          "name": "MACD (12, 26, 9)",
+          "buyScore": 8,
+          "sellScore": 2,
+          "value": "Histogram 18.126"
+        },
+        {
+          "name": "ADX / DMI (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ADX 28.82 · +DI 29.83 · −DI 37.41"
+        },
+        {
+          "name": "ATR 波動率 (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ATR / 收盤 3.91%"
+        }
+      ],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-01",
-      "lastSuccessfulFetchAt": "2026-12-01T04:38:01.453214+08:00",
-      "lastAttemptedAt": "2026-12-01T04:38:01.453214+08:00",
+      "lastSuccessfulFetchAt": "2026-12-02T13:11:46.914132+08:00",
+      "lastAttemptedAt": "2026-12-02T13:11:46.914132+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-01T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-02T16:00:00+08:00"
     },
     {
       "id": "0050",
@@ -3306,7 +3404,7 @@
       "confirmed": false,
       "leveraged": false,
       "status": "stale",
-      "dataCount": 1213,
+      "dataCount": 1211,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -3318,10 +3416,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-01",
-      "lastSuccessfulFetchAt": "2026-12-01T04:38:01.453214+08:00",
-      "lastAttemptedAt": "2026-12-01T04:38:01.453214+08:00",
+      "lastSuccessfulFetchAt": "2026-12-02T13:11:46.914132+08:00",
+      "lastAttemptedAt": "2026-12-02T13:11:46.914132+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-01T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-02T16:00:00+08:00"
     },
     {
       "id": "00631L",
@@ -4411,7 +4509,7 @@
       "confirmed": false,
       "leveraged": true,
       "status": "stale",
-      "dataCount": 1213,
+      "dataCount": 1211,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -4423,10 +4521,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-01",
-      "lastSuccessfulFetchAt": "2026-12-01T04:38:01.453214+08:00",
-      "lastAttemptedAt": "2026-12-01T04:38:01.453214+08:00",
+      "lastSuccessfulFetchAt": "2026-12-02T13:11:46.914132+08:00",
+      "lastAttemptedAt": "2026-12-02T13:11:46.914132+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-01T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-02T16:00:00+08:00"
     },
     {
       "id": "00685L",
@@ -5516,7 +5614,7 @@
       "confirmed": false,
       "leveraged": true,
       "status": "stale",
-      "dataCount": 1213,
+      "dataCount": 1211,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -5528,10 +5626,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-01",
-      "lastSuccessfulFetchAt": "2026-12-01T04:38:01.453214+08:00",
-      "lastAttemptedAt": "2026-12-01T04:38:01.453214+08:00",
+      "lastSuccessfulFetchAt": "2026-12-02T13:11:46.914132+08:00",
+      "lastAttemptedAt": "2026-12-02T13:11:46.914132+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-01T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-02T16:00:00+08:00"
     },
     {
       "id": "sp500",
@@ -6616,72 +6714,23 @@
           "close": 7344.72998046875
         }
       ],
-      "buyScore": 5.3,
-      "sellScore": 5.2,
+      "buyScore": null,
+      "sellScore": null,
       "confirmed": false,
       "leveraged": false,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1254,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "SMA50 7589.61 · SMA200 7356.83"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 6,
-          "sellScore": null,
-          "value": "距252日高點 −6.06%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 46.87"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 58.26 · D 41.80"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 7014.06 · 上軌 7766.35"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 4,
-          "sellScore": 6,
-          "value": "Histogram -2.504"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 27.58 · +DI 20.11 · −DI 36.90"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 1.99%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-11-30",
+      "expectedSession": "2026-12-01",
       "lastSuccessfulFetchAt": "2026-12-01T21:07:47.223212+08:00",
       "lastAttemptedAt": "2026-12-01T21:07:47.223212+08:00",
       "sourceError": null,
@@ -7770,72 +7819,23 @@
           "close": 24479.2109375
         }
       ],
-      "buyScore": 6.2,
-      "sellScore": 4.4,
+      "buyScore": null,
+      "sellScore": null,
       "confirmed": false,
       "leveraged": false,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1254,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "SMA50 25892.05 · SMA200 25182.37"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −11.31%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 46.92"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 56.41 · D 41.51"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 23054.37 · 上軌 26069.37"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 22.416"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 30.88 · +DI 23.43 · −DI 36.95"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 2.85%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-11-30",
+      "expectedSession": "2026-12-01",
       "lastSuccessfulFetchAt": "2026-12-01T21:07:47.223212+08:00",
       "lastAttemptedAt": "2026-12-01T21:07:47.223212+08:00",
       "sourceError": null,
@@ -7849,12 +7849,10 @@
       "region": "asia",
       "kind": "index",
       "sourceUrl": "https://global.krx.co.kr/",
-      "sessionDate": "2026-11-27",
-      "close": 4915.68017578125,
-      "changePct": 4.34,
+      "sessionDate": "2026-12-01",
+      "close": 5284.580078125,
+      "changePct": 1.21,
       "sparkline": [
-        6835.7998046875,
-        6562.72021484375,
         6579.47998046875,
         6687.2099609375,
         6995.39013671875,
@@ -7912,17 +7910,11 @@
         5006.02978515625,
         4697.509765625,
         4711.2099609375,
-        4915.68017578125
+        4915.68017578125,
+        5221.169921875,
+        5284.580078125
       ],
       "history": [
-        {
-          "date": "2025-11-18",
-          "close": 3953.6201171875
-        },
-        {
-          "date": "2025-11-19",
-          "close": 3929.510009765625
-        },
         {
           "date": "2025-11-20",
           "close": 4004.85009765625
@@ -8922,29 +8914,86 @@
         {
           "date": "2026-11-27",
           "close": 4915.68017578125
+        },
+        {
+          "date": "2026-11-30",
+          "close": 5221.169921875
+        },
+        {
+          "date": "2026-12-01",
+          "close": 5284.580078125
         }
       ],
-      "buyScore": null,
-      "sellScore": null,
+      "buyScore": 6.2,
+      "sellScore": 4.4,
       "confirmed": false,
       "leveraged": false,
-      "status": "stale",
+      "status": "fresh",
       "dataCount": 1220,
-      "scoreStatus": "warming",
+      "scoreStatus": "ready",
       "reasons": [
-        "行情尚未更新至最近完整交易日"
+        "長期趨勢與進場節奏綜合觀察"
       ],
-      "details": [],
+      "details": [
+        {
+          "name": "長期均線",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "SMA50 5796.63 · SMA200 6516.08"
+        },
+        {
+          "name": "高點回落",
+          "buyScore": 8,
+          "sellScore": null,
+          "value": "距252日高點 −42.02%"
+        },
+        {
+          "name": "RSI (14)",
+          "buyScore": 6,
+          "sellScore": 5,
+          "value": "RSI 50.02"
+        },
+        {
+          "name": "KD (9, 1/3)",
+          "buyScore": 6,
+          "sellScore": 5,
+          "value": "K 65.97 · D 46.05"
+        },
+        {
+          "name": "布林通道 (20, 2)",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "下軌 4604.08 · 上軌 5604.20"
+        },
+        {
+          "name": "MACD (12, 26, 9)",
+          "buyScore": 8,
+          "sellScore": 2,
+          "value": "Histogram 60.621"
+        },
+        {
+          "name": "ADX / DMI (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ADX 25.82 · +DI 30.38 · −DI 27.36"
+        },
+        {
+          "name": "ATR 波動率 (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ATR / 收盤 4.76%"
+        }
+      ],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-01",
-      "lastSuccessfulFetchAt": "2026-12-01T04:38:01.453214+08:00",
-      "lastAttemptedAt": "2026-12-01T04:38:01.453214+08:00",
+      "lastSuccessfulFetchAt": "2026-12-02T13:11:46.914132+08:00",
+      "lastAttemptedAt": "2026-12-02T13:11:46.914132+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-01T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-02T16:00:00+08:00"
     },
     {
       "id": "nikkei",
@@ -8954,12 +9003,10 @@
       "region": "asia",
       "kind": "index",
       "sourceUrl": "https://indexes.nikkei.co.jp/en/nkave",
-      "sessionDate": "2026-11-27",
-      "close": 58711.109375,
-      "changePct": 2.11,
+      "sessionDate": "2026-12-01",
+      "close": 60355.8515625,
+      "changePct": 0.47,
       "sparkline": [
-        66405.5625,
-        66311.9296875,
         66215.34375,
         64325.640625,
         64214.48046875,
@@ -9017,17 +9064,11 @@
         58644.62890625,
         57011.62109375,
         57499.16015625,
-        58711.109375
+        58711.109375,
+        60070.75,
+        60355.8515625
       ],
       "history": [
-        {
-          "date": "2025-11-13",
-          "close": 51281.828125
-        },
-        {
-          "date": "2025-11-14",
-          "close": 50376.53125
-        },
         {
           "date": "2025-11-17",
           "close": 50323.91015625
@@ -10027,29 +10068,86 @@
         {
           "date": "2026-11-27",
           "close": 58711.109375
+        },
+        {
+          "date": "2026-11-30",
+          "close": 60070.75
+        },
+        {
+          "date": "2026-12-01",
+          "close": 60355.8515625
         }
       ],
-      "buyScore": null,
-      "sellScore": null,
+      "buyScore": 6.2,
+      "sellScore": 4.4,
       "confirmed": false,
       "leveraged": false,
-      "status": "stale",
+      "status": "fresh",
       "dataCount": 1220,
-      "scoreStatus": "warming",
+      "scoreStatus": "ready",
       "reasons": [
-        "行情尚未更新至最近完整交易日"
+        "長期趨勢與進場節奏綜合觀察"
       ],
-      "details": [],
+      "details": [
+        {
+          "name": "長期均線",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "SMA50 63327.13 · SMA200 62422.61"
+        },
+        {
+          "name": "高點回落",
+          "buyScore": 8,
+          "sellScore": null,
+          "value": "距252日高點 −16.60%"
+        },
+        {
+          "name": "RSI (14)",
+          "buyScore": 6,
+          "sellScore": 5,
+          "value": "RSI 49.09"
+        },
+        {
+          "name": "KD (9, 1/3)",
+          "buyScore": 6,
+          "sellScore": 5,
+          "value": "K 67.69 · D 47.91"
+        },
+        {
+          "name": "布林通道 (20, 2)",
+          "buyScore": 5,
+          "sellScore": 5,
+          "value": "下軌 56185.10 · 上軌 63009.83"
+        },
+        {
+          "name": "MACD (12, 26, 9)",
+          "buyScore": 8,
+          "sellScore": 2,
+          "value": "Histogram 291.061"
+        },
+        {
+          "name": "ADX / DMI (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ADX 36.87 · +DI 19.68 · −DI 30.43"
+        },
+        {
+          "name": "ATR 波動率 (14)",
+          "buyScore": null,
+          "sellScore": null,
+          "value": "ATR / 收盤 2.65%"
+        }
+      ],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-01",
-      "lastSuccessfulFetchAt": "2026-12-01T04:38:01.453214+08:00",
-      "lastAttemptedAt": "2026-12-01T04:38:01.453214+08:00",
+      "lastSuccessfulFetchAt": "2026-12-02T13:11:46.914132+08:00",
+      "lastAttemptedAt": "2026-12-02T13:11:46.914132+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-01T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-02T16:00:00+08:00"
     }
   ],
   "sentiment": [
