@@ -1,10 +1,10 @@
 {
   "version": 1,
   "rulesVersion": "research-v1",
-  "generatedAt": "2026-12-04T20:06:21.339285+08:00",
+  "generatedAt": "2026-12-05T00:31:48.822309+08:00",
   "expectedTaiwanSession": "2026-12-04",
   "scheduleText": "亞洲 週一至五 16:00 · 美國 週二至六 08:00（台北時間）",
-  "lastBatch": "us",
+  "lastBatch": "asia",
   "researchSources": true,
   "privateResearch": false,
   "markets": [
@@ -1096,7 +1096,7 @@
       "confirmed": false,
       "leveraged": false,
       "status": "stale",
-      "dataCount": 1212,
+      "dataCount": 1211,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -1108,10 +1108,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-04",
-      "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
-      "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
+      "lastSuccessfulFetchAt": "2026-12-05T00:31:48.822309+08:00",
+      "lastAttemptedAt": "2026-12-05T00:31:48.822309+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-07T16:00:00+08:00"
     },
     {
       "id": "2330",
@@ -1189,7 +1189,7 @@
       "history": [
         {
           "date": "2025-11-20",
-          "close": 1437.3731689453125
+          "close": 1437.373046875
         },
         {
           "date": "2025-11-21",
@@ -1201,7 +1201,7 @@
         },
         {
           "date": "2025-11-25",
-          "close": 1397.8577880859375
+          "close": 1397.857666015625
         },
         {
           "date": "2025-11-26",
@@ -1217,7 +1217,7 @@
         },
         {
           "date": "2025-12-01",
-          "close": 1392.9183349609375
+          "close": 1392.918212890625
         },
         {
           "date": "2025-12-02",
@@ -1225,15 +1225,15 @@
         },
         {
           "date": "2025-12-03",
-          "close": 1432.4337158203125
+          "close": 1432.43359375
         },
         {
           "date": "2025-12-04",
-          "close": 1427.4942626953125
+          "close": 1427.494140625
         },
         {
           "date": "2025-12-05",
-          "close": 1442.3126220703125
+          "close": 1442.3125
         },
         {
           "date": "2025-12-08",
@@ -1261,7 +1261,7 @@
         },
         {
           "date": "2025-12-16",
-          "close": 1422.3406982421875
+          "close": 1422.3408203125
         },
         {
           "date": "2025-12-17",
@@ -1289,15 +1289,15 @@
         },
         {
           "date": "2025-12-26",
-          "close": 1496.678955078125
+          "close": 1496.6790771484375
         },
         {
           "date": "2025-12-29",
-          "close": 1516.5028076171875
+          "close": 1516.502685546875
         },
         {
           "date": "2025-12-30",
-          "close": 1506.5909423828125
+          "close": 1506.5908203125
         },
         {
           "date": "2025-12-31",
@@ -1317,15 +1317,15 @@
         },
         {
           "date": "2026-01-07",
-          "close": 1660.223388671875
+          "close": 1660.2235107421875
         },
         {
           "date": "2026-01-08",
-          "close": 1670.13525390625
+          "close": 1670.1353759765625
         },
         {
           "date": "2026-01-09",
-          "close": 1665.179443359375
+          "close": 1665.1793212890625
         },
         {
           "date": "2026-01-12",
@@ -1349,11 +1349,11 @@
         },
         {
           "date": "2026-01-19",
-          "close": 1744.4737548828125
+          "close": 1744.4735107421875
         },
         {
           "date": "2026-01-20",
-          "close": 1759.34130859375
+          "close": 1759.3414306640625
         },
         {
           "date": "2026-01-21",
@@ -1361,11 +1361,11 @@
         },
         {
           "date": "2026-01-22",
-          "close": 1744.4737548828125
+          "close": 1744.4735107421875
         },
         {
           "date": "2026-01-23",
-          "close": 1754.385498046875
+          "close": 1754.3853759765625
         },
         {
           "date": "2026-01-26",
@@ -1381,11 +1381,11 @@
         },
         {
           "date": "2026-01-29",
-          "close": 1789.07666015625
+          "close": 1789.0767822265625
         },
         {
           "date": "2026-01-30",
-          "close": 1759.34130859375
+          "close": 1759.3414306640625
         },
         {
           "date": "2026-02-02",
@@ -1413,23 +1413,23 @@
         },
         {
           "date": "2026-02-10",
-          "close": 1863.4149169921875
+          "close": 1863.4150390625
         },
         {
           "date": "2026-02-11",
-          "close": 1898.106201171875
+          "close": 1898.1063232421875
         },
         {
           "date": "2026-02-23",
-          "close": 1883.238525390625
+          "close": 1883.2386474609375
         },
         {
           "date": "2026-02-24",
-          "close": 1947.665283203125
+          "close": 1947.6651611328125
         },
         {
           "date": "2026-02-25",
-          "close": 1997.2239990234375
+          "close": 1997.22412109375
         },
         {
           "date": "2026-02-26",
@@ -1449,11 +1449,11 @@
         },
         {
           "date": "2026-03-05",
-          "close": 1883.238525390625
+          "close": 1883.2386474609375
         },
         {
           "date": "2026-03-06",
-          "close": 1873.326904296875
+          "close": 1873.3267822265625
         },
         {
           "date": "2026-03-09",
@@ -1465,7 +1465,7 @@
         },
         {
           "date": "2026-03-11",
-          "close": 1922.8857421875
+          "close": 1922.8856201171875
         },
         {
           "date": "2026-03-12",
@@ -1477,7 +1477,7 @@
         },
         {
           "date": "2026-03-16",
-          "close": 1828.723876953125
+          "close": 1828.7237548828125
         },
         {
           "date": "2026-03-17",
@@ -2201,7 +2201,7 @@
       "confirmed": false,
       "leveraged": false,
       "status": "stale",
-      "dataCount": 1212,
+      "dataCount": 1211,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -2213,10 +2213,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-04",
-      "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
-      "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
+      "lastSuccessfulFetchAt": "2026-12-05T00:31:48.822309+08:00",
+      "lastAttemptedAt": "2026-12-05T00:31:48.822309+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-07T16:00:00+08:00"
     },
     {
       "id": "0050",
@@ -3306,7 +3306,7 @@
       "confirmed": false,
       "leveraged": false,
       "status": "stale",
-      "dataCount": 1213,
+      "dataCount": 1212,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -3318,10 +3318,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-04",
-      "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
-      "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
+      "lastSuccessfulFetchAt": "2026-12-05T00:31:48.822309+08:00",
+      "lastAttemptedAt": "2026-12-05T00:31:48.822309+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-07T16:00:00+08:00"
     },
     {
       "id": "00631L",
@@ -4411,7 +4411,7 @@
       "confirmed": false,
       "leveraged": true,
       "status": "stale",
-      "dataCount": 1213,
+      "dataCount": 1212,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -4423,10 +4423,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-04",
-      "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
-      "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
+      "lastSuccessfulFetchAt": "2026-12-05T00:31:48.822309+08:00",
+      "lastAttemptedAt": "2026-12-05T00:31:48.822309+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-07T16:00:00+08:00"
     },
     {
       "id": "00685L",
@@ -5516,7 +5516,7 @@
       "confirmed": false,
       "leveraged": true,
       "status": "stale",
-      "dataCount": 1213,
+      "dataCount": 1212,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -5528,10 +5528,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-04",
-      "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
-      "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
+      "lastSuccessfulFetchAt": "2026-12-05T00:31:48.822309+08:00",
+      "lastAttemptedAt": "2026-12-05T00:31:48.822309+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-07T16:00:00+08:00"
     },
     {
       "id": "sp500",
@@ -8929,7 +8929,7 @@
       "confirmed": false,
       "leveraged": false,
       "status": "stale",
-      "dataCount": 1221,
+      "dataCount": 1220,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -8941,10 +8941,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-04",
-      "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
-      "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
+      "lastSuccessfulFetchAt": "2026-12-05T00:31:48.822309+08:00",
+      "lastAttemptedAt": "2026-12-05T00:31:48.822309+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-07T16:00:00+08:00"
     },
     {
       "id": "nikkei",
@@ -10034,7 +10034,7 @@
       "confirmed": false,
       "leveraged": false,
       "status": "stale",
-      "dataCount": 1221,
+      "dataCount": 1220,
       "scoreStatus": "warming",
       "reasons": [
         "行情尚未更新至最近完整交易日"
@@ -10046,10 +10046,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-04",
-      "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
-      "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
+      "lastSuccessfulFetchAt": "2026-12-05T00:31:48.822309+08:00",
+      "lastAttemptedAt": "2026-12-05T00:31:48.822309+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T16:00:00+08:00"
+      "nextUpdateAt": "2026-12-07T16:00:00+08:00"
     }
   ],
   "sentiment": [
