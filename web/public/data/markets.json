@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rulesVersion": "research-v1",
-  "generatedAt": "2026-12-04T06:53:19.749006+08:00",
-  "expectedTaiwanSession": "2026-12-03",
+  "generatedAt": "2026-12-04T20:06:21.339285+08:00",
+  "expectedTaiwanSession": "2026-12-04",
   "scheduleText": "亞洲 週一至五 16:00 · 美國 週二至六 08:00（台北時間）",
   "lastBatch": "us",
   "researchSources": true,
@@ -1091,72 +1091,23 @@
           "close": 42043.08984375
         }
       ],
-      "buyScore": 7.4,
-      "sellScore": 2.9,
+      "buyScore": null,
+      "sellScore": null,
       "confirmed": false,
       "leveraged": false,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1212,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "SMA50 44484.52 · SMA200 41883.24"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −15.61%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 51.36"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 80.18 · D 67.28"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 36295.62 · 上軌 44747.47"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 518.456"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 32.59 · +DI 25.48 · −DI 32.10"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 4.00%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-03",
+      "expectedSession": "2026-12-04",
       "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
       "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
       "sourceError": null,
@@ -2245,72 +2196,23 @@
           "close": 2315.0
         }
       ],
-      "buyScore": 7.4,
-      "sellScore": 2.9,
-      "confirmed": true,
+      "buyScore": null,
+      "sellScore": null,
+      "confirmed": false,
       "leveraged": false,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1212,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "SMA50 2352.50 · SMA200 2242.13"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −10.44%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 54.38"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 82.11 · D 70.08"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 2009.47 · 上軌 2422.53"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 26.657"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 26.12 · +DI 28.12 · −DI 33.80"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 3.68%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-03",
+      "expectedSession": "2026-12-04",
       "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
       "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
       "sourceError": null,
@@ -3399,72 +3301,23 @@
           "close": 99.19999694824219
         }
       ],
-      "buyScore": 7.4,
-      "sellScore": 2.9,
-      "confirmed": true,
+      "buyScore": null,
+      "sellScore": null,
+      "confirmed": false,
       "leveraged": false,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1213,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "SMA50 103.80 · SMA200 96.93"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −14.85%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 52.15"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 81.90 · D 69.09"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 85.63 · 上軌 104.88"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 1.201"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 31.82 · +DI 28.14 · −DI 36.42"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 3.95%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-03",
+      "expectedSession": "2026-12-04",
       "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
       "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
       "sourceError": null,
@@ -4553,72 +4406,23 @@
           "close": 29.020000457763672
         }
       ],
-      "buyScore": 6.2,
-      "sellScore": 4.4,
+      "buyScore": null,
+      "sellScore": null,
       "confirmed": false,
       "leveraged": true,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1213,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "SMA50 33.31 · SMA200 31.48"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −30.72%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 50.15"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 79.70 · D 65.11"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 21.51 · 上軌 33.05"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 0.692"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 31.96 · +DI 27.02 · −DI 36.55"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 7.70%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-03",
+      "expectedSession": "2026-12-04",
       "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
       "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
       "sourceError": null,
@@ -5707,72 +5511,23 @@
           "close": 9.350000381469727
         }
       ],
-      "buyScore": 6.2,
-      "sellScore": 4.4,
+      "buyScore": null,
+      "sellScore": null,
       "confirmed": false,
       "leveraged": true,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1213,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "SMA50 10.93 · SMA200 10.34"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −32.59%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 49.61"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 79.17 · D 64.34"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 6.88 · 上軌 10.75"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 0.231"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 32.60 · +DI 25.40 · −DI 35.70"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 8.00%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-03",
+      "expectedSession": "2026-12-04",
       "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
       "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
       "sourceError": null,
@@ -6927,10 +6682,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-03",
-      "lastSuccessfulFetchAt": "2026-12-04T06:53:19.749006+08:00",
-      "lastAttemptedAt": "2026-12-04T06:53:19.749006+08:00",
+      "lastSuccessfulFetchAt": "2026-12-04T20:06:21.339285+08:00",
+      "lastAttemptedAt": "2026-12-04T20:06:21.339285+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T08:00:00+08:00"
+      "nextUpdateAt": "2026-12-05T08:00:00+08:00"
     },
     {
       "id": "nasdaq",
@@ -8081,10 +7836,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-03",
-      "lastSuccessfulFetchAt": "2026-12-04T06:53:19.749006+08:00",
-      "lastAttemptedAt": "2026-12-04T06:53:19.749006+08:00",
+      "lastSuccessfulFetchAt": "2026-12-04T20:06:21.339285+08:00",
+      "lastAttemptedAt": "2026-12-04T20:06:21.339285+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-04T08:00:00+08:00"
+      "nextUpdateAt": "2026-12-05T08:00:00+08:00"
     },
     {
       "id": "kospi",
@@ -9169,72 +8924,23 @@
           "close": 5518.27001953125
         }
       ],
-      "buyScore": 6.2,
-      "sellScore": 4.4,
+      "buyScore": null,
+      "sellScore": null,
       "confirmed": false,
       "leveraged": false,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1221,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "SMA50 5741.78 · SMA200 6519.15"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −39.46%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 55.14"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 80.99 · D 63.69"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 4632.50 · 上軌 5555.74"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 100.346"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 23.74 · +DI 31.55 · −DI 24.44"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 4.40%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-03",
+      "expectedSession": "2026-12-04",
       "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
       "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
       "sourceError": null,
@@ -10323,72 +10029,23 @@
           "close": 61609.8984375
         }
       ],
-      "buyScore": 6.2,
-      "sellScore": 4.4,
+      "buyScore": null,
+      "sellScore": null,
       "confirmed": false,
       "leveraged": false,
-      "status": "fresh",
+      "status": "stale",
       "dataCount": 1221,
-      "scoreStatus": "ready",
+      "scoreStatus": "warming",
       "reasons": [
-        "長期趨勢與進場節奏綜合觀察"
+        "行情尚未更新至最近完整交易日"
       ],
-      "details": [
-        {
-          "name": "長期均線",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "SMA50 63223.84 · SMA200 62493.26"
-        },
-        {
-          "name": "高點回落",
-          "buyScore": 8,
-          "sellScore": null,
-          "value": "距252日高點 −14.86%"
-        },
-        {
-          "name": "RSI (14)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "RSI 53.45"
-        },
-        {
-          "name": "KD (9, 1/3)",
-          "buyScore": 6,
-          "sellScore": 5,
-          "value": "K 79.90 · D 63.79"
-        },
-        {
-          "name": "布林通道 (20, 2)",
-          "buyScore": 5,
-          "sellScore": 5,
-          "value": "下軌 56478.60 · 上軌 62413.54"
-        },
-        {
-          "name": "MACD (12, 26, 9)",
-          "buyScore": 8,
-          "sellScore": 2,
-          "value": "Histogram 512.595"
-        },
-        {
-          "name": "ADX / DMI (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ADX 32.97 · +DI 22.74 · −DI 27.01"
-        },
-        {
-          "name": "ATR 波動率 (14)",
-          "buyScore": null,
-          "sellScore": null,
-          "value": "ATR / 收盤 2.52%"
-        }
-      ],
+      "details": [],
       "cross": null,
       "sourceName": "Yahoo Finance · 免費研究來源",
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-03",
+      "expectedSession": "2026-12-04",
       "lastSuccessfulFetchAt": "2026-12-03T17:35:28.231226+08:00",
       "lastAttemptedAt": "2026-12-03T17:35:28.231226+08:00",
       "sourceError": null,
@@ -10400,12 +10057,12 @@
       "id": "vix",
       "name": "VIX 波動率",
       "label": "市場的心跳",
-      "value": 18.38,
-      "status": "來源更新落後",
+      "value": 18.46,
+      "status": "已收盤",
       "url": "https://www.cboe.com/tradable_products/vix/",
-      "sessionDate": "2026-12-02",
-      "lastSuccessfulFetchAt": "2026-12-04T06:53:19.749006+08:00",
-      "lastAttemptedAt": "2026-12-04T06:53:19.749006+08:00"
+      "sessionDate": "2026-12-03",
+      "lastSuccessfulFetchAt": "2026-12-04T20:06:21.339285+08:00",
+      "lastAttemptedAt": "2026-12-04T20:06:21.339285+08:00"
     },
     {
       "id": "fear",
@@ -10414,7 +10071,7 @@
       "value": null,
       "status": "資料來源暫時無法取得",
       "url": "https://www.cnn.com/markets/fear-and-greed",
-      "lastAttemptedAt": "2026-12-04T06:53:19.749006+08:00"
+      "lastAttemptedAt": "2026-12-04T20:06:21.339285+08:00"
     }
   ],
   "research": {
