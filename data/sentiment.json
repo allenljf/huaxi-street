@@ -3,15 +3,15 @@
     "id": "vix",
     "name": "VIX 波動率",
     "label": "市場的心跳",
-    "value": 17.39,
-    "sessionDate": "2026-12-18",
+    "value": 17.0,
+    "sessionDate": "2026-12-21",
     "status": "已收盤",
     "url": "https://www.cboe.com/tradable_products/vix/",
-    "lastSuccessfulFetchAt": "2026-12-19T11:09:35.258339+08:00",
-    "lastAttemptedAt": "2026-12-19T11:09:35.258339+08:00"
+    "lastSuccessfulFetchAt": "2026-12-22T12:54:04.234686+08:00",
+    "lastAttemptedAt": "2026-12-22T12:54:04.234686+08:00"
   },
   "fear": {
-    "lastAttemptedAt": "2026-12-19T11:09:35.258339+08:00",
+    "lastAttemptedAt": "2026-12-22T12:54:04.234686+08:00",
     "status": "資料來源暫時無法取得"
   }
 }
