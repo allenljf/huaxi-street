@@ -1,10 +1,10 @@
 {
   "version": 1,
   "rulesVersion": "research-v1",
-  "generatedAt": "2026-12-23T23:20:32.545021+08:00",
+  "generatedAt": "2026-12-24T12:10:40.352506+08:00",
   "expectedTaiwanSession": "2026-12-23",
   "scheduleText": "亞洲 週一至五 16:00 · 美國 週二至六 08:00（台北時間）",
-  "lastBatch": "asia",
+  "lastBatch": "us",
   "researchSources": true,
   "privateResearch": false,
   "markets": [
@@ -5786,11 +5786,10 @@
       "region": "us",
       "kind": "index",
       "sourceUrl": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/",
-      "sessionDate": "2026-12-22",
-      "close": 7318.06982421875,
-      "changePct": -0.42,
+      "sessionDate": "2026-12-23",
+      "close": 7378.43994140625,
+      "changePct": 0.82,
       "sparkline": [
-        7670.83984375,
         7651.5400390625,
         7666.4501953125,
         7722.72021484375,
@@ -5849,13 +5848,10 @@
         7196.60009765625,
         7301.330078125,
         7349.16015625,
-        7318.06982421875
+        7318.06982421875,
+        7378.43994140625
       ],
       "history": [
-        {
-          "date": "2025-12-22",
-          "close": 6878.490234375
-        },
         {
           "date": "2025-12-23",
           "close": 6909.7900390625
@@ -6859,9 +6855,13 @@
         {
           "date": "2026-12-22",
           "close": 7318.06982421875
+        },
+        {
+          "date": "2026-12-23",
+          "close": 7378.43994140625
         }
       ],
-      "buyScore": 5.6,
+      "buyScore": 5.7,
       "sellScore": 4.4,
       "confirmed": false,
       "leveraged": false,
@@ -6876,49 +6876,49 @@
           "name": "長期均線",
           "buyScore": 5,
           "sellScore": 5,
-          "value": "SMA50 7419.99 · SMA200 7385.07"
+          "value": "SMA50 7411.45 · SMA200 7388.06"
         },
         {
           "name": "高點回落",
           "buyScore": 6,
           "sellScore": null,
-          "value": "距252日高點 −6.41%"
+          "value": "距252日高點 −5.63%"
         },
         {
           "name": "RSI (14)",
-          "buyScore": 5,
+          "buyScore": 6,
           "sellScore": 5,
-          "value": "RSI 52.41"
+          "value": "RSI 54.93"
         },
         {
           "name": "KD (9, 1/3)",
           "buyScore": 6,
           "sellScore": 5,
-          "value": "K 76.22 · D 57.59"
+          "value": "K 84.02 · D 66.40"
         },
         {
           "name": "布林通道 (20, 2)",
           "buyScore": 5,
           "sellScore": 5,
-          "value": "下軌 6922.40 · 上軌 7517.83"
+          "value": "下軌 6923.59 · 上軌 7534.37"
         },
         {
           "name": "MACD (12, 26, 9)",
           "buyScore": 8,
           "sellScore": 2,
-          "value": "Histogram 33.133"
+          "value": "Histogram 40.535"
         },
         {
           "name": "ADX / DMI (14)",
           "buyScore": null,
           "sellScore": null,
-          "value": "ADX 29.40 · +DI 25.95 · −DI 30.48"
+          "value": "ADX 27.42 · +DI 28.12 · −DI 29.08"
         },
         {
           "name": "ATR 波動率 (14)",
           "buyScore": null,
           "sellScore": null,
-          "value": "ATR / 收盤 1.72%"
+          "value": "ATR / 收盤 1.66%"
         }
       ],
       "cross": null,
@@ -6926,11 +6926,11 @@
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-22",
-      "lastSuccessfulFetchAt": "2026-12-23T12:03:43.948077+08:00",
-      "lastAttemptedAt": "2026-12-23T12:03:43.948077+08:00",
+      "expectedSession": "2026-12-23",
+      "lastSuccessfulFetchAt": "2026-12-24T12:10:40.352506+08:00",
+      "lastAttemptedAt": "2026-12-24T12:10:40.352506+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-24T08:00:00+08:00"
+      "nextUpdateAt": "2026-12-25T08:00:00+08:00"
     },
     {
       "id": "nasdaq",
@@ -6940,11 +6940,10 @@
       "region": "us",
       "kind": "index",
       "sourceUrl": "https://www.nasdaq.com/market-activity/index/comp",
-      "sessionDate": "2026-12-22",
-      "close": 24745.98046875,
-      "changePct": -1.08,
+      "sessionDate": "2026-12-23",
+      "close": 25028.962890625,
+      "changePct": 1.14,
       "sparkline": [
-        26797.5390625,
         26861.060546875,
         26871.599609375,
         27190.859375,
@@ -7003,13 +7002,10 @@
         24420.1796875,
         24888.1796875,
         25017.279296875,
-        24745.98046875
+        24745.98046875,
+        25028.962890625
       ],
       "history": [
-        {
-          "date": "2025-12-22",
-          "close": 23428.830078125
-        },
         {
           "date": "2025-12-23",
           "close": 23561.83984375
@@ -8013,9 +8009,13 @@
         {
           "date": "2026-12-22",
           "close": 24745.98046875
+        },
+        {
+          "date": "2026-12-23",
+          "close": 25028.962890625
         }
       ],
-      "buyScore": 6.1,
+      "buyScore": 5.7,
       "sellScore": 4.4,
       "confirmed": false,
       "leveraged": false,
@@ -8030,49 +8030,49 @@
           "name": "長期均線",
           "buyScore": 5,
           "sellScore": 5,
-          "value": "SMA50 24931.02 · SMA200 25295.77"
+          "value": "SMA50 24887.52 · SMA200 25307.43"
         },
         {
           "name": "高點回落",
-          "buyScore": 8,
+          "buyScore": 6,
           "sellScore": null,
-          "value": "距252日高點 −10.34%"
+          "value": "距252日高點 −9.31%"
         },
         {
           "name": "RSI (14)",
-          "buyScore": 5,
+          "buyScore": 6,
           "sellScore": 5,
-          "value": "RSI 53.83"
+          "value": "RSI 56.34"
         },
         {
           "name": "KD (9, 1/3)",
           "buyScore": 6,
           "sellScore": 5,
-          "value": "K 75.51 · D 60.73"
+          "value": "K 81.39 · D 67.62"
         },
         {
           "name": "布林通道 (20, 2)",
           "buyScore": 5,
           "sellScore": 5,
-          "value": "下軌 22942.16 · 上軌 25272.85"
+          "value": "下軌 22954.45 · 上軌 25390.10"
         },
         {
           "name": "MACD (12, 26, 9)",
           "buyScore": 8,
           "sellScore": 2,
-          "value": "Histogram 193.567"
+          "value": "Histogram 210.682"
         },
         {
           "name": "ADX / DMI (14)",
           "buyScore": null,
           "sellScore": null,
-          "value": "ADX 22.56 · +DI 29.47 · −DI 27.71"
+          "value": "ADX 21.55 · +DI 31.18 · −DI 26.37"
         },
         {
           "name": "ATR 波動率 (14)",
           "buyScore": null,
           "sellScore": null,
-          "value": "ATR / 收盤 2.32%"
+          "value": "ATR / 收盤 2.24%"
         }
       ],
       "cross": null,
@@ -8080,11 +8080,11 @@
       "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
-      "expectedSession": "2026-12-22",
-      "lastSuccessfulFetchAt": "2026-12-23T12:03:43.948077+08:00",
-      "lastAttemptedAt": "2026-12-23T12:03:43.948077+08:00",
+      "expectedSession": "2026-12-23",
+      "lastSuccessfulFetchAt": "2026-12-24T12:10:40.352506+08:00",
+      "lastAttemptedAt": "2026-12-24T12:10:40.352506+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2026-12-24T08:00:00+08:00"
+      "nextUpdateAt": "2026-12-25T08:00:00+08:00"
     },
     {
       "id": "kospi",
@@ -10302,12 +10302,12 @@
       "id": "vix",
       "name": "VIX 波動率",
       "label": "市場的心跳",
-      "value": 17.35,
+      "value": 15.68,
       "status": "已收盤",
       "url": "https://www.cboe.com/tradable_products/vix/",
-      "sessionDate": "2026-12-22",
-      "lastSuccessfulFetchAt": "2026-12-23T12:03:43.948077+08:00",
-      "lastAttemptedAt": "2026-12-23T12:03:43.948077+08:00"
+      "sessionDate": "2026-12-23",
+      "lastSuccessfulFetchAt": "2026-12-24T12:10:40.352506+08:00",
+      "lastAttemptedAt": "2026-12-24T12:10:40.352506+08:00"
     },
     {
       "id": "fear",
@@ -10316,7 +10316,7 @@
       "value": null,
       "status": "資料來源暫時無法取得",
       "url": "https://www.cnn.com/markets/fear-and-greed",
-      "lastAttemptedAt": "2026-12-23T12:03:43.948077+08:00"
+      "lastAttemptedAt": "2026-12-24T12:10:40.352506+08:00"
     }
   ],
   "research": {
