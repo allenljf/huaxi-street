@@ -42515,7 +42515,7 @@
     "provider": "yahoo"
   },
   "sp500": {
-    "lastAttemptedAt": "2026-12-25T11:54:29.163633+08:00",
+    "lastAttemptedAt": "2026-12-26T11:52:29.035374+08:00",
     "bars": [
       {
         "date": "2021-12-27",
@@ -51314,12 +51314,12 @@
     "sourceName": "Yahoo Finance · 免費研究來源",
     "sourceUrl": "https://finance.yahoo.com/",
     "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
-    "lastSuccessfulFetchAt": "2026-12-25T11:54:29.163633+08:00",
+    "lastSuccessfulFetchAt": "2026-12-26T11:52:29.035374+08:00",
     "lastError": null,
     "provider": "yahoo"
   },
   "nasdaq": {
-    "lastAttemptedAt": "2026-12-25T11:54:29.163633+08:00",
+    "lastAttemptedAt": "2026-12-26T11:52:29.035374+08:00",
     "bars": [
       {
         "date": "2021-12-27",
@@ -60101,9 +60101,9 @@
       },
       {
         "date": "2026-12-24",
-        "open": 25111.048828125,
-        "high": 25258.4140625,
-        "low": 25108.71875,
+        "open": 25111.05078125,
+        "high": 25258.41015625,
+        "low": 25108.720703125,
         "close": 25187.150390625
       }
     ],
@@ -60118,7 +60118,7 @@
     "sourceName": "Yahoo Finance · 免費研究來源",
     "sourceUrl": "https://finance.yahoo.com/",
     "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
-    "lastSuccessfulFetchAt": "2026-12-25T11:54:29.163633+08:00",
+    "lastSuccessfulFetchAt": "2026-12-26T11:52:29.035374+08:00",
     "lastError": null,
     "provider": "yahoo"
   },
