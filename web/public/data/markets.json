@@ -1,10 +1,10 @@
 {
   "version": 1,
   "rulesVersion": "research-v1",
-  "generatedAt": "2027-01-01T12:41:46.689968+08:00",
+  "generatedAt": "2027-01-02T00:13:38.976408+08:00",
   "expectedTaiwanSession": "2026-12-31",
   "scheduleText": "亞洲 週一至五 16:00 · 美國 週二至六 08:00（台北時間）",
-  "lastBatch": "us",
+  "lastBatch": "asia",
   "researchSources": true,
   "privateResearch": false,
   "markets": [
@@ -1157,10 +1157,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-31",
-      "lastSuccessfulFetchAt": "2026-12-31T23:52:40.767071+08:00",
-      "lastAttemptedAt": "2026-12-31T23:52:40.767071+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T00:13:38.976408+08:00",
+      "lastAttemptedAt": "2027-01-02T00:13:38.976408+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-01T16:00:00+08:00"
+      "nextUpdateAt": "2027-01-04T16:00:00+08:00"
     },
     {
       "id": "2330",
@@ -1254,15 +1254,15 @@
         },
         {
           "date": "2025-12-23",
-          "close": 1471.979248046875
+          "close": 1471.9791259765625
         },
         {
           "date": "2025-12-24",
-          "close": 1476.918701171875
+          "close": 1476.9185791015625
         },
         {
           "date": "2025-12-26",
-          "close": 1491.7373046875
+          "close": 1491.7371826171875
         },
         {
           "date": "2025-12-29",
@@ -1286,7 +1286,7 @@
         },
         {
           "date": "2026-01-06",
-          "close": 1684.37890625
+          "close": 1684.3787841796875
         },
         {
           "date": "2026-01-07",
@@ -1322,7 +1322,7 @@
         },
         {
           "date": "2026-01-19",
-          "close": 1738.7135009765625
+          "close": 1738.713623046875
         },
         {
           "date": "2026-01-20",
@@ -1334,11 +1334,11 @@
         },
         {
           "date": "2026-01-22",
-          "close": 1738.7135009765625
+          "close": 1738.713623046875
         },
         {
           "date": "2026-01-23",
-          "close": 1748.5926513671875
+          "close": 1748.5927734375
         },
         {
           "date": "2026-01-26",
@@ -1346,11 +1346,11 @@
         },
         {
           "date": "2026-01-27",
-          "close": 1758.4716796875
+          "close": 1758.4718017578125
         },
         {
           "date": "2026-01-28",
-          "close": 1797.9879150390625
+          "close": 1797.988037109375
         },
         {
           "date": "2026-01-29",
@@ -1370,7 +1370,7 @@
         },
         {
           "date": "2026-02-04",
-          "close": 1763.4112548828125
+          "close": 1763.411376953125
         },
         {
           "date": "2026-02-05",
@@ -1378,7 +1378,7 @@
         },
         {
           "date": "2026-02-06",
-          "close": 1758.4716796875
+          "close": 1758.4718017578125
         },
         {
           "date": "2026-02-09",
@@ -1386,7 +1386,7 @@
         },
         {
           "date": "2026-02-10",
-          "close": 1857.26220703125
+          "close": 1857.2623291015625
         },
         {
           "date": "2026-02-11",
@@ -1410,11 +1410,11 @@
         },
         {
           "date": "2026-03-02",
-          "close": 1951.1134033203125
+          "close": 1951.11328125
         },
         {
           "date": "2026-03-03",
-          "close": 1911.59716796875
+          "close": 1911.5970458984375
         },
         {
           "date": "2026-03-04",
@@ -1430,7 +1430,7 @@
         },
         {
           "date": "2026-03-09",
-          "close": 1788.10888671875
+          "close": 1788.1090087890625
         },
         {
           "date": "2026-03-10",
@@ -1442,7 +1442,7 @@
         },
         {
           "date": "2026-03-12",
-          "close": 1862.201904296875
+          "close": 1862.2017822265625
         },
         {
           "date": "2026-03-13",
@@ -2311,10 +2311,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-31",
-      "lastSuccessfulFetchAt": "2026-12-31T23:52:40.767071+08:00",
-      "lastAttemptedAt": "2026-12-31T23:52:40.767071+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T00:13:38.976408+08:00",
+      "lastAttemptedAt": "2027-01-02T00:13:38.976408+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-01T16:00:00+08:00"
+      "nextUpdateAt": "2027-01-04T16:00:00+08:00"
     },
     {
       "id": "0050",
@@ -2400,7 +2400,7 @@
         },
         {
           "date": "2025-12-19",
-          "close": 61.25736999511719
+          "close": 61.25737380981445
         },
         {
           "date": "2025-12-22",
@@ -2416,11 +2416,11 @@
         },
         {
           "date": "2025-12-26",
-          "close": 63.11959457397461
+          "close": 63.119598388671875
         },
         {
           "date": "2025-12-29",
-          "close": 63.95269775390625
+          "close": 63.952693939208984
         },
         {
           "date": "2025-12-30",
@@ -2456,7 +2456,7 @@
         },
         {
           "date": "2026-01-12",
-          "close": 68.9512939453125
+          "close": 68.95130157470703
         },
         {
           "date": "2026-01-13",
@@ -2468,11 +2468,11 @@
         },
         {
           "date": "2026-01-15",
-          "close": 69.2453384399414
+          "close": 69.24533081054688
         },
         {
           "date": "2026-01-16",
-          "close": 70.56848907470703
+          "close": 70.56849670410156
         },
         {
           "date": "2026-01-19",
@@ -3465,10 +3465,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-31",
-      "lastSuccessfulFetchAt": "2026-12-31T23:52:40.767071+08:00",
-      "lastAttemptedAt": "2026-12-31T23:52:40.767071+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T00:13:38.976408+08:00",
+      "lastAttemptedAt": "2027-01-02T00:13:38.976408+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-01T16:00:00+08:00"
+      "nextUpdateAt": "2027-01-04T16:00:00+08:00"
     },
     {
       "id": "00631L",
@@ -4619,10 +4619,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-31",
-      "lastSuccessfulFetchAt": "2026-12-31T23:52:40.767071+08:00",
-      "lastAttemptedAt": "2026-12-31T23:52:40.767071+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T00:13:38.976408+08:00",
+      "lastAttemptedAt": "2027-01-02T00:13:38.976408+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-01T16:00:00+08:00"
+      "nextUpdateAt": "2027-01-04T16:00:00+08:00"
     },
     {
       "id": "00685L",
@@ -5773,10 +5773,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-31",
-      "lastSuccessfulFetchAt": "2026-12-31T23:52:40.767071+08:00",
-      "lastAttemptedAt": "2026-12-31T23:52:40.767071+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T00:13:38.976408+08:00",
+      "lastAttemptedAt": "2027-01-02T00:13:38.976408+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-01T16:00:00+08:00"
+      "nextUpdateAt": "2027-01-04T16:00:00+08:00"
     },
     {
       "id": "sp500",
@@ -9235,10 +9235,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-30",
-      "lastSuccessfulFetchAt": "2026-12-31T23:52:40.767071+08:00",
-      "lastAttemptedAt": "2026-12-31T23:52:40.767071+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T00:13:38.976408+08:00",
+      "lastAttemptedAt": "2027-01-02T00:13:38.976408+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-01T16:00:00+08:00"
+      "nextUpdateAt": "2027-01-04T16:00:00+08:00"
     },
     {
       "id": "nikkei",
@@ -10389,10 +10389,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-30",
-      "lastSuccessfulFetchAt": "2026-12-31T23:52:40.767071+08:00",
-      "lastAttemptedAt": "2026-12-31T23:52:40.767071+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T00:13:38.976408+08:00",
+      "lastAttemptedAt": "2027-01-02T00:13:38.976408+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-01T16:00:00+08:00"
+      "nextUpdateAt": "2027-01-04T16:00:00+08:00"
     }
   ],
   "sentiment": [
