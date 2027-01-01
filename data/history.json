@@ -42501,15 +42501,8 @@
     "provider": "yahoo"
   },
   "sp500": {
-    "lastAttemptedAt": "2026-12-31T12:23:50.116378+08:00",
+    "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00",
     "bars": [
-      {
-        "date": "2021-12-31",
-        "open": 4775.2099609375,
-        "high": 4786.830078125,
-        "low": 4765.75,
-        "close": 4766.18017578125
-      },
       {
         "date": "2022-01-03",
         "open": 4778.14013671875,
@@ -51280,33 +51273,33 @@
         "high": 7401.7001953125,
         "low": 7300.64013671875,
         "close": 7331.43994140625
+      },
+      {
+        "date": "2026-12-31",
+        "open": 7314.3701171875,
+        "high": 7322.60009765625,
+        "low": 7217.919921875,
+        "close": 7265.60986328125
       }
     ],
     "priceBasis": "vendor-adjusted",
     "quoteSnapshot": {
-      "date": "2026-12-30",
-      "close": 7331.43994140625,
-      "changePct": -0.8380442253347886
+      "date": "2026-12-31",
+      "close": 7265.60986328125,
+      "changePct": -0.8979147159510537
     },
-    "eventsReviewedThrough": "2026-12-30",
+    "eventsReviewedThrough": "2026-12-31",
     "events": [],
     "sourceName": "Yahoo Finance · 免費研究來源",
     "sourceUrl": "https://finance.yahoo.com/",
     "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
-    "lastSuccessfulFetchAt": "2026-12-31T12:23:50.116378+08:00",
+    "lastSuccessfulFetchAt": "2027-01-01T12:41:46.689968+08:00",
     "lastError": null,
     "provider": "yahoo"
   },
   "nasdaq": {
-    "lastAttemptedAt": "2026-12-31T12:23:50.116378+08:00",
+    "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00",
     "bars": [
-      {
-        "date": "2021-12-31",
-        "open": 15722.91015625,
-        "high": 15777.4296875,
-        "low": 15643.9404296875,
-        "close": 15644.9697265625
-      },
       {
         "date": "2022-01-03",
         "open": 15732.5,
@@ -60075,22 +60068,29 @@
         "date": "2026-12-30",
         "open": 24973.01953125,
         "high": 24999.650390625,
-        "low": 24565.921875,
-        "close": 24729.818359375
+        "low": 24565.919921875,
+        "close": 24729.8203125
+      },
+      {
+        "date": "2026-12-31",
+        "open": 24691.87890625,
+        "high": 24704.32421875,
+        "low": 24283.197265625,
+        "close": 24493.16796875
       }
     ],
     "priceBasis": "vendor-adjusted",
     "quoteSnapshot": {
-      "date": "2026-12-30",
-      "close": 24729.818359375,
-      "changePct": -0.8281560201641613
+      "date": "2026-12-31",
+      "close": 24493.16796875,
+      "changePct": -0.9569513274238384
     },
-    "eventsReviewedThrough": "2026-12-30",
+    "eventsReviewedThrough": "2026-12-31",
     "events": [],
     "sourceName": "Yahoo Finance · 免費研究來源",
     "sourceUrl": "https://finance.yahoo.com/",
     "licenseNote": "Yahoo資料使用條款適用；接入或使用者選擇不代表取得再散布授權。",
-    "lastSuccessfulFetchAt": "2026-12-31T12:23:50.116378+08:00",
+    "lastSuccessfulFetchAt": "2027-01-01T12:41:46.689968+08:00",
     "lastError": null,
     "provider": "yahoo"
   },
