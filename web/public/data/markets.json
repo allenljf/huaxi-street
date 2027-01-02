@@ -1,10 +1,10 @@
 {
   "version": 1,
   "rulesVersion": "research-v1",
-  "generatedAt": "2027-01-02T00:13:38.976408+08:00",
+  "generatedAt": "2027-01-02T12:06:20.567273+08:00",
   "expectedTaiwanSession": "2026-12-31",
   "scheduleText": "亞洲 週一至五 16:00 · 美國 週二至六 08:00（台北時間）",
-  "lastBatch": "asia",
+  "lastBatch": "us",
   "researchSources": true,
   "privateResearch": false,
   "markets": [
@@ -6927,10 +6927,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-31",
-      "lastSuccessfulFetchAt": "2027-01-01T12:41:46.689968+08:00",
-      "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T12:06:20.567273+08:00",
+      "lastAttemptedAt": "2027-01-02T12:06:20.567273+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-02T08:00:00+08:00"
+      "nextUpdateAt": "2027-01-05T08:00:00+08:00"
     },
     {
       "id": "nasdaq",
@@ -6941,7 +6941,7 @@
       "kind": "index",
       "sourceUrl": "https://www.nasdaq.com/market-activity/index/comp",
       "sessionDate": "2026-12-31",
-      "close": 24493.16796875,
+      "close": 24493.169921875,
       "changePct": -0.96,
       "sparkline": [
         27538.689453125,
@@ -7003,7 +7003,7 @@
         25090.630859375,
         24936.330078125,
         24729.8203125,
-        24493.16796875
+        24493.169921875
       ],
       "history": [
         {
@@ -8012,7 +8012,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 24493.16796875
+          "close": 24493.169921875
         }
       ],
       "buyScore": 5.8,
@@ -8030,7 +8030,7 @@
           "name": "長期均線",
           "buyScore": 5,
           "sellScore": 5,
-          "value": "SMA50 24728.22 · SMA200 25369.68"
+          "value": "SMA50 24728.23 · SMA200 25369.68"
         },
         {
           "name": "高點回落",
@@ -8081,10 +8081,10 @@
       "dataSourceUrl": "https://finance.yahoo.com/",
       "adjustment": "來源調整後OHLC（分割／配息）",
       "expectedSession": "2026-12-31",
-      "lastSuccessfulFetchAt": "2027-01-01T12:41:46.689968+08:00",
-      "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00",
+      "lastSuccessfulFetchAt": "2027-01-02T12:06:20.567273+08:00",
+      "lastAttemptedAt": "2027-01-02T12:06:20.567273+08:00",
       "sourceError": null,
-      "nextUpdateAt": "2027-01-02T08:00:00+08:00"
+      "nextUpdateAt": "2027-01-05T08:00:00+08:00"
     },
     {
       "id": "kospi",
@@ -10404,8 +10404,8 @@
       "status": "已收盤",
       "url": "https://www.cboe.com/tradable_products/vix/",
       "sessionDate": "2026-12-31",
-      "lastSuccessfulFetchAt": "2027-01-01T12:41:46.689968+08:00",
-      "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00"
+      "lastSuccessfulFetchAt": "2027-01-02T12:06:20.567273+08:00",
+      "lastAttemptedAt": "2027-01-02T12:06:20.567273+08:00"
     },
     {
       "id": "fear",
@@ -10414,7 +10414,7 @@
       "value": null,
       "status": "資料來源暫時無法取得",
       "url": "https://www.cnn.com/markets/fear-and-greed",
-      "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00"
+      "lastAttemptedAt": "2027-01-02T12:06:20.567273+08:00"
     }
   ],
   "research": {

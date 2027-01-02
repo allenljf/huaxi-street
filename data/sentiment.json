@@ -7,11 +7,11 @@
     "sessionDate": "2026-12-31",
     "status": "已收盤",
     "url": "https://www.cboe.com/tradable_products/vix/",
-    "lastSuccessfulFetchAt": "2027-01-01T12:41:46.689968+08:00",
-    "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00"
+    "lastSuccessfulFetchAt": "2027-01-02T12:06:20.567273+08:00",
+    "lastAttemptedAt": "2027-01-02T12:06:20.567273+08:00"
   },
   "fear": {
-    "lastAttemptedAt": "2027-01-01T12:41:46.689968+08:00",
+    "lastAttemptedAt": "2027-01-02T12:06:20.567273+08:00",
     "status": "資料來源暫時無法取得"
   }
 }
